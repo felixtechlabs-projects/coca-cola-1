@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 
+    Flexbox: one directional layout
+    row
+    cols
+alignment:1) Horizontal 2) vertical
+div: block element
+span: inline element
+
+    .outer-container {
+        display: flex;
+        flex-direction: row/column/row-reverse/col-reverse
+        flex-wrap: wrap/nowrap/wrap-reverse
+        justify-content: flex-start/flex-end/center/space-around/space-between/space-evenly
+        align-items: flex-start/flex-end/center/stretch/baseline <- one flex line
+        align-content:flex-start/flex-end/center/stretch/baseline <- multiple flex lines
+    }
+
+    .child-container {
+        order: -1
+        flex-grow: 1;
+        flex-shrink: 1;
+        align-self: overrides the value align-items flex-start/flex-end/center/stretch/baseline
+    }
+
+    box: content exactly in center => display: flex, just-center, ali-center
+    -->
+
+
+    <div class="container">
+        <div> Div 1 </div>
+        <div> Div 2 </div>
+        <div id="three"> Div 3 </div>
+        <!-- <div> Div 1 </div>
+        <div> Div 2 </div>
+        <div> Div 3 </div>
+        <div> Div 1 </div>
+        <div> Div 2 </div>
+        <div> Div 3 </div>
+        <div> Div 1 </div>
+        <div> Div 2 </div>
+        <div> Div 3 </div>
+        <div> Div 1 </div>
+        <div> Div 2 </div>
+        <div> Div 3 </div> -->
+    </div>
+</body>
+</html>
